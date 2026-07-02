@@ -152,13 +152,13 @@ void deleteStudent(){
          if(roll==roll_no[i]){
             //deletes the student data and shifts left the remaining data
             for(int j=i;j<total_students-1;j++){
-            roll_no[i]=roll_no[i+1]; 
-            name[i]=name[i+1];
-            age[i]=age[i+1];
-            branch[i]=branch[i+1];
-            semester[i]=semester[i+1];
-            cgpa[i]=cgpa[i+1];
-            attendance[i]=attendance[i+1];
+            roll_no[j]=roll_no[j+1]; 
+            name[j]=name[j+1];
+            age[j]=age[j+1];
+            branch[j]=branch[j+1];
+            semester[j]=semester[j+1];
+            cgpa[j]=cgpa[j+1];
+            attendance[j]=attendance[j+1];
             }
             }
     }
@@ -215,7 +215,7 @@ int main() {
     cin>>user_name;
     cout<<"enter your password: "<<endl;
     cin>>password;
-    if(user_name=="Manipal"&&password=="Manipal20"){
+    if(user_name== "Manipal" && password== "Manipal20"){
         cout<<"login sucessful\n";
         do{
         option=menuDriven();
